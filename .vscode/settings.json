@@ -1,0 +1,4 @@
+{
+  "editor.quickSuggestions": { "strings": "on" },
+  "tailwindCSS.experimental.configFile": "intellisense.css"
+}
